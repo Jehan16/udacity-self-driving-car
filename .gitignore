@@ -1,0 +1,23 @@
+# --- Python & Environment ---
+__pycache__/
+*.py[cod]
+venv/
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints
+
+# --- Data & Simulator Logs ---
+# The project requires collecting training data 
+# These files are typically too large for GitHub.
+IMG/
+driving_log.csv
+driving_log_jungle.csv
+
+# --- Trained Models ---
+# The project requires saving multiple model architectures [cite: 19, 21]
+# Binary weight files are heavy and should generally be ignored.
+*.h5
+
+# --- System Files (Optional but recommended) ---
+.DS_Store
+Thumbs.db
