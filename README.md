@@ -19,33 +19,38 @@ This project implements a Convolutional Neural Network (CNN) to drive a car auto
 
 ---
 
-```bash
+
 1. Set Up Virtual Environment (venv)
 Open your terminal/command prompt in the project folder and run the commands for your OS.
 
-# Create venv specifically with Python 3.10
+Create venv specifically with Python 3.10
+```bash
 py -3.10 -m venv venv
+```
 
-# Activate the environment
+2. Activate the environment
+```bash
 .\venv\Scripts\activate
+```
 
-2. Install Dependencies
+3. Install Dependencies
 Once the environment is active, install the required packages:
 
-Bash
-
+```bash
 pip install -r requirements.txt
-How to Run the Car
+```
+
+4. How to Run the Car
 Launch the Simulator: Open the Udacity Simulator and select Autonomous Mode.
 
-Run the Python Script: In your terminal (with venv active), run the drive.py script:
+5. Run the Python Script: In your terminal (with venv active), run the drive.py script:
 
-Bash
-
+```bash
 python drive.py
+```
 Watch it Drive: The car should now start driving itself in the simulator.
 
-Project Structure
+## Project Structure
 drive.py: The script that connects the model to the simulator.
 
 utils.py: Helper functions for image preprocessing and augmentation.
@@ -53,3 +58,23 @@ utils.py: Helper functions for image preprocessing and augmentation.
 train.py / train_final.py: Scripts used to train the models.
 
 requirements.txt: List of Python dependencies.
+
+```
+📦 
+├─ IMG
+├─ driving_log.csv
+├─ drive.py
+├─ fine_tune.py
+├─ model_comparison.png
+├─ models.py
+├─ requirements.txt
+├─ train.py
+├─ utils.py
+├─ NVIDIA_mode.h5
+├─ CustomDeep_model.h5
+├─ LeNet_model.h5
+├─ ResNet50_model.h5
+├─ VGG16_model.h5
+├─ README.md
+└─ .gitignore
+```
