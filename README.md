@@ -9,6 +9,14 @@ This project implements a Convolutional Neural Network (CNN) to drive a car auto
 - **Python 3.10** (Strictly required for compatibility with TensorFlow 2.15 and the Simulator)
 - [cite_start]**Udacity Self-Driving Car Simulator**: [Download Here](https://github.com/udacity/self-driving-car-sim)
 
+## 📥 Dataset & Pre-trained Models
+
+**[📂 Click Here to Download Dataset & Models (Google Drive)](https://drive.google.com/drive/folders/1XmG-6fZI0Glb_TFGANBxxQTURMoiPgnd?usp=sharing)**
+
+- **Dataset:** Contains the `IMG` folder and `driving_log.csv`.
+- **Models:** Contains heavy `.h5` files that were too large for this repository.
+- **Instruction:** Download the `IMG` folder and place it in the root directory of this project before training.
+
 ---
 
 ```bash
