@@ -1,6 +1,30 @@
+# Mac OS
 # --- Core AI & Data ---
-tensorflow-macos==2.15.0
-tensorflow-metal==1.1.0
+# tensorflow-macos==2.15.0
+# tensorflow-metal==1.1.0
+# numpy==1.26.4
+# pandas==2.2.1
+# scikit-learn==1.4.1.post1
+# opencv-python==4.9.0.80
+# matplotlib==3.8.3
+# Pillow==10.2.0
+
+# --- Simulator Communication (CRITICAL VERSIONS) ---
+# These specific versions are required to talk to the Udacity Simulator
+# python-socketio==4.6.1
+# python-engineio==3.13.2
+# Flask==2.0.3
+# Werkzeug==2.0.3
+
+# --- Mac M2 Compatibility Fixes ---
+# Newer versions of these prevent freezing on Apple Silicon
+# eventlet==0.33.3
+# greenlet==3.0.3
+
+
+# Windows
+# --- Core AI & Data ---
+tensorflow==2.15.0
 numpy==1.26.4
 pandas==2.2.1
 scikit-learn==1.4.1.post1
@@ -9,13 +33,13 @@ matplotlib==3.8.3
 Pillow==10.2.0
 
 # --- Simulator Communication (CRITICAL VERSIONS) ---
-# These specific versions are required to talk to the Udacity Simulator
+# DO NOT CHANGE THESE. 
+# The Udacity simulator requires these specific older versions to connect.
 python-socketio==4.6.1
 python-engineio==3.13.2
 Flask==2.0.3
 Werkzeug==2.0.3
 
-# --- Mac M2 Compatibility Fixes ---
-# Newer versions of these prevent freezing on Apple Silicon
+# --- Server Utilities ---
 eventlet==0.33.3
 greenlet==3.0.3
