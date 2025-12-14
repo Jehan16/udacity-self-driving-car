@@ -62,7 +62,7 @@ def send_control(steering_angle, throttle):
     }, skip_sid=True)
 
 if __name__ == '__main__':
-    # LOAD YOUR BEST MODEL HERE
+    # LOAD YOUR BEST MODEL HERE - change the model name before running the code
     model_filename = 'NVIDIA_Final.h5' 
     
     try:
